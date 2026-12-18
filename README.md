@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" alt="Joshua Smullen — Backend, Security, Applied AI" width="100%" />
+  <img src="./assets/profile-pixels.svg" alt="Joshua Smullen | Backend, security, and applied AI" width="100%" />
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@ I'm studying **Computer Science at Grove City College**, with a minor in **Machi
 - **My experience:** AI and security engineering at **Pennsylvania State Treasury**, and software engineering at **Eurofins**.
 - **Away from the keyboard:** chess, investing, and finding the next interesting thing to build.
 
-### Things I'm building
+### 01 / Things I'm building
 
 | Project | What it's about | Built with |
 | :--- | :--- | :--- |
@@ -27,7 +27,7 @@ I'm studying **Computer Science at Grove City College**, with a minor in **Machi
 | **[AutoAgent](https://github.com/JTSmullen/AutoAgent)** | A telemetry and agent-system project exploring event-driven ingestion, distributed security, and AI tooling. | Java · Kafka · PostgreSQL · Spring AI |
 | **[Trading Strategy Backtester](https://github.com/JTSmullen/MCPStrategyBacktester)** | Describe a trading strategy in plain English and explore its historical performance with metrics and an interactive equity curve. | Python · Flask · Gemini · Backtrader |
 
-### My toolkit
+### 02 / My toolkit
 
 | Area | Technologies |
 | :--- | :--- |
@@ -37,7 +37,7 @@ I'm studying **Computer Science at Grove City College**, with a minor in **Machi
 | **Security & AI** | JWT / JWKS · IAM · Zero Trust · Model Context Protocol · Agent workflows |
 
 <details>
-<summary><strong>A little more about my experience</strong></summary>
+<summary><strong>03 / A little more about my experience</strong></summary>
 
 - **Pennsylvania State Treasury · AI & Security Systems Engineer Intern · Summer 2026**  
   Worked on financial API security, automated cloud red-teaming, and identity and access management workflows.
